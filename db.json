@@ -1,0 +1,254 @@
+{
+  "books": [
+    {
+      "id": "f7cb",
+      "title": "Magic sitiga sarguzashla",
+      "author": "ismoilMagic",
+      "description": "Fantanga baqirmoq",
+      "images": "https://storage.kun.uz/source/10/8vt6xPyhQM6i4N-cBjbOto-HnJ7XA9Bc.jpg"
+    },
+    {
+      "id": "a9d1",
+      "title": "Sehrli dunyoga sayohat",
+      "author": "ismoilMagic",
+      "description": "Fantastik voqealar davom etadi",
+      "images": "https://storage.kun.uz/source/10/8vt6xPyhQM6i4N-cBjbOto-HnJ7XA9Bc.jpg"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "6d43",
+      "title": "s",
+      "author": "s",
+      "description": "s",
+      "images": "s"
+    },
+    {
+      "id": "a98a",
+      "title": "",
+      "author": "",
+      "description": "",
+      "images": ""
+    }
+  ],
+  "parfemium": [
+    {
+      "id": "1",
+      "name": "Luxurious Elixir Rough",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.9,
+      "reviews": 201,
+      "image": "/Img1.png"
+    },
+    {
+      "id": "2",
+      "name": "The Golden Legacy",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.8,
+      "reviews": 193,
+      "image": "/img2.png"
+    },
+    {
+      "id": "3",
+      "name": "Luxurious Elixir",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.9,
+      "reviews": 198,
+      "image": "/img3.png"
+    },
+    {
+      "id": "4",
+      "name": "Luxurious Essence",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.9,
+      "reviews": 212,
+      "image": "/img4.png"
+    },
+    {
+      "id": "5",
+      "name": "Aurum Aura",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.8,
+      "reviews": 204,
+      "image": "/img5.png"
+    },
+    {
+      "id": "6",
+      "name": "Gleaming Gilt",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.8,
+      "reviews": 231,
+      "image": "/img6.png"
+    },
+    {
+      "id": "7",
+      "name": "Gilded Elixir Rough",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.7,
+      "reviews": 203,
+      "image": "/public/img7.png"
+    },
+    {
+      "id": "8",
+      "name": "Golden Luminary",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.6,
+      "reviews": 192,
+      "image": "/public/img8.png"
+    },
+    {
+      "id": "9",
+      "name": "Decadent Opal",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.7,
+      "reviews": 190,
+      "image": "/public/img9.png"
+    },
+    {
+      "id": "10",
+      "name": "Gilded Elixir",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.8,
+      "reviews": 199,
+      "image": "/public/img10.png"
+    },
+    {
+      "id": "11",
+      "name": "Decadent Opal",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.7,
+      "reviews": 190,
+      "image": "/public/img11.png"
+    },
+    {
+      "id": "12",
+      "name": "Gilded Elixir",
+      "price": "$2200",
+      "volume": "100ml",
+      "rating": 4.8,
+      "reviews": 199,
+      "image": "/public/img12.png"
+    },
+    {
+      "id": "1141",
+      "name": "davron",
+      "price": "magic",
+      "volume": "asd",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtef4QrAEBhTrPtqrHyP3apCO7okLLh6xiLA&s"
+    }
+  ]
+}
